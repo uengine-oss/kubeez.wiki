@@ -66,11 +66,12 @@ xx.xx.xx.xx kuberez.io api.kuberez.io
 
 > 1. k8s 팔레트의 Routing 카테고리에서 Service를 클릭한다.
 > 2. 해당 Service 객체를 더블클릭하여 프로퍼티 편집창을 오픈한다. UI 편집기를 통해 Service의 name, 서비스 할 App name, 서비스 port, 서비스 target port, 서비스 type을 설정한다.
-> 3. Service 객체의 화살표 이미지를 클릭하여 Deployment 객체에 연결할 경우 Deployment 객체의 name과 port가 Service의 App name, target port에 자동으로 설정된다.
+> 3. Service 객체의 화살표 연결선 이미지를 클릭하여 Deployment 객체에 연결할 경우 Deployment 객체의 name과 port가 Service의 App name, target port에 자동으로 설정된다.
 
 ### 3. Volume 생성
 
 > 1. k8s 팔레트의 Persistence 카테고리에서 Persistent Volume을 클릭한다.
+> 2. 해당 Volume 객체의 편집창을 통해 Volume의 name, Access Mode, Storage, Reclaim Policy, Volume Mode를 설정한다.
 
 
 
