@@ -34,13 +34,13 @@ kubectl apply -f https://raw.githubusercontent.com/kubernetes/ingress-nginx/mast
 3. Ingress IP를 확인한다.
 ```
 kubectl get ingress
-# NAME      HOSTS                                             ADDRESS          PORTS   AGE
-# gateway   kuberez.io,api.kuberez.io,webkubectl.kuberez.io   [IP]             80      3h42m
+# NAME      HOSTS                       ADDRESS          PORTS   AGE
+# kuberez   kuberez.io,api.kuberez.io   35.225.135.251   80      39m
 ```
 
 4. host와 Ingress IP가 포워딩되도록 hosts 파일을 수정한다.
 ```
-xx.xx.xx.xx kuberez.io api.kuberez.io webkubectl.kuberez.io
+xx.xx.xx.xx kuberez.io api.kuberez.io
 ```
 
 ###### 실행 화면(kuberez.io 접속)
@@ -57,16 +57,20 @@ xx.xx.xx.xx kuberez.io api.kuberez.io webkubectl.kuberez.io
 > 2. +버튼을 클릭하여 팝업창에 클러스터 정보를 입력하고 SAVE 버튼을 누른다.
 > 3. 등록된 클러스터를 클릭한다.
 
-### 1. Deployment 생성 및 배포
+### 1. Deployment 생성
 
-> 1. k8s 팔레트의 Workload 카테고리에서 Deployment를 선택한다.
-> 2. 해당 Deployment 객체를 더블클릭하여 프로퍼티 편집창을 오픈한다. UI 편집기를 통해 쿠버네티스 객체의 yaml를 직접 편집할 수 있다.
-> 3. 우측 상단의 Deploy 버튼을 클릭하여 등록된 클러스터에 배포한다.
-> 4. 객체의 컨텍스트 메뉴에서 Terminal Open을 클릭하여 화면 하단에 터미널창이 생성되는지 확인한다.
-> 5. 컨텍스트 메뉴에서 Get Deployment 메뉴를 클릭하여 터미널창에서 명령어가 실행되는지 확인한다.
+> 1. k8s 팔레트의 Workload 카테고리에서 Deployment를 클릭한다.
+> 2. 해당 Deployment 객체를 더블클릭하여 프로퍼티 편집창을 오픈한다. UI 편집기를 통해 Deployment의 name, replicas, image, port 번호를 설정한다.
 
-### 2. Service 배포
+### 2. Service 생성
 
-> 1. k8s 팔레트의 Routing 카테고리에서 Service를 선택한다.
-> 2. 해당 Service 객체를 더블클릭하여 프로퍼티 편집창을 오픈한다. UI 편집기를 통해 Service yaml을 편집한다.
+> 1. k8s 팔레트의 Routing 카테고리에서 Service를 클릭한다.
+> 2. 해당 Service 객체를 더블클릭하여 프로퍼티 편집창을 오픈한다. UI 편집기를 통해 Service의 name, 서비스 할 App name, 서비스 port, 서비스 target port, 서비스 type을 설정한다.
+> 3. Service 객체의 화살표 이미지를 클릭하여 Deployment 객체에 연결할 경우 Deployment 객체의 name과 port가 Service의 App name, target port에 자동으로 설정된다.
+
+### 3. Volume 생성
+
+> 1. k8s 팔레트의 Persistence 카테고리에서 Persistent Volume을 클릭한다.
+
+
 
