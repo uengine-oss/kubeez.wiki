@@ -1,4 +1,4 @@
-# Kuber-Ez는
+# Kuber-Ez
 
 ## 화면 구성
 ![kuberEz_ui2](https://user-images.githubusercontent.com/48265118/92445281-16c97280-f1ef-11ea-8601-a76bcc9f4c2d.png)
