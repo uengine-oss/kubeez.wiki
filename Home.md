@@ -70,8 +70,15 @@ xx.xx.xx.xx kuberez.io api.kuberez.io
 
 ### Palette Category Object
 
-|Category|Object|
-|Workload|namespace|
-|Workload|namespace|
-|Workload|namespace|
-
+|          Category         |          Object         |                       |                 |                    |                |           |      |           |                  |          |
+|:-------------------------:|:-----------------------:|-----------------------|-----------------|--------------------|----------------|-----------|------|-----------|------------------|----------|
+| Workload                  | Namespace               | Deployment            | Replicaset      | Pod                | StatefulSet    | DaemonSet |      |           |                  |          |
+| Routing                   | Service                 | Ingress               |                 |                    |                |           |      |           |                  |          |
+| Persistence               | PersistentVolume        | PersistentVolumeClaim | StorageClass    |                    |                |           |      |           |                  |          |
+| Autoscaler                | HorizontalPodAutoScaler |                       |                 |                    |                |           |      |           |                  |          |
+| Job                       | Job                     | CronJob               |                 |                    |                |           |      |           |                  |          |
+| Configuration             | ConfigMap               | Secret                |                 |                    |                |           |      |           |                  |          |
+| Role Based Access Control | Role                    | RoleBinding           | ClusterRole     | ClusterRoleBinding | ServiceAccount |           |      |           |                  |          |
+| Istio                     | Gateway                 | VirtualService        | DestinationRule | ServiceEntry       | Sidecar        | Quota     | Rule | QuotaSpec | QuotaSpecBinding | MemQuota |
+| Knative                   | Service                 |                       |                 |                    |                |           |      |           |                  |          |
+| Argo                      | Workflow                |                       |                 |                    |                |           |      |           |                  |          |
