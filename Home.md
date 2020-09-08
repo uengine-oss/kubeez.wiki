@@ -1,4 +1,4 @@
-# Kuber-Ez 사용자 가이드
+# About Kuber-Ez
 ###### Kuber-Ez is a web-based tool for kubernetes manifest composition and operation tool in a visual way that requires minimal understanding of Yaml and CLI
 
 ### Kuber-Ez의 기능
