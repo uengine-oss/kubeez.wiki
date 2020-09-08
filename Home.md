@@ -49,29 +49,29 @@ xx.xx.xx.xx kuberez.io api.kuberez.io
 
 
 ## UI 사용법
-###### Kubernetes 서버에 배포 하기 위해선 Kubernetes Cluster가 필요하다.
 
-### 0. 사용자의 Kubernetes Cluster 등록
+### Snapshots
+![kuberEz_ui2](https://user-images.githubusercontent.com/48265118/92429611-6e56e680-f1cd-11ea-9397-da718947d8d4.png)
 
-> 1. 우측 상단의 톱니바퀴 버튼을 클릭한다.
-> 2. +버튼을 클릭하여 팝업창에 클러스터 정보를 입력하고 SAVE 버튼을 누른다.
-> 3. 등록된 클러스터를 클릭한다.
+#### 1. k8s object palette
+- 쿠버네티스 오브젝트 팔레트로 각 카테고리에서 모델링할 오브젝트를 찾아 클릭하여 캔버스에 객체를 생성할 수 있다.
 
-### 1. Deployment 생성
+#### 2. manage cluster, deploy, code preview button
+- 왼쪽부터 클러스터 관리, 디플로이, Code Preview 버튼이다. 
+- 클러스터 관리 버튼을 클릭시 화면에서 사용할 클러스터를 등록 및 삭제, 선택할 수 있다.
+- 디플로이 버튼을 클릭시 선택된 클러스터에 객체를 배포할 수 있다.
+- Code Preview 버튼을 클릭시 캔버스에 모델링된 모든 객체의 Yaml을 template별로 확인할 수 있다. (e.g. Separate File per kind, Helm)
+- Code의 Download Archive 클릭시 객체의 Yaml 파일을 template별로 다운 받을 수 있다.
 
-> 1. k8s 팔레트의 Workload 카테고리에서 Deployment를 클릭한다.
-> 2. 해당 Deployment 객체를 더블클릭하여 프로퍼티 편집창을 오픈한다. UI 편집기를 통해 Deployment의 name, replicas, image, port 번호를 설정한다.
-
-### 2. Service 생성
-
-> 1. k8s 팔레트의 Routing 카테고리에서 Service를 클릭한다.
-> 2. 해당 Service 객체를 더블클릭하여 프로퍼티 편집창을 오픈한다. UI 편집기를 통해 Service의 name, 서비스 할 App name, 서비스 port, 서비스 target port, 서비스 type을 설정한다.
-> 3. Service 객체의 화살표 연결선 이미지를 클릭하여 Deployment 객체에 연결할 경우 Deployment 객체의 name과 port가 Service의 App name, target port에 자동으로 설정된다.
-
-### 3. Volume 생성
-
-> 1. k8s 팔레트의 Persistence 카테고리에서 Persistent Volume을 클릭한다.
-> 2. 해당 Volume 객체의 편집창을 통해 Volume의 name, Access Mode, Storage, Reclaim Policy, Volume Mode를 설정한다.
+#### 3. Web Kubectl
+- kuberentes CLI 커멘드 명령어를 출력하는 shell 영역으로 객체의 컨텍스트 메뉴에서 Terminal Open을 클릭시 화면에 호출된다.
+- 객체의 컨텍스트 메뉴에서 명령어를 클릭시 호출된 화면에 명령어가 출력되어 쿠버네티스 명령어 기능을 학습할 수 있다.
 
 
+### Palette Category Object
+
+|Category|Object|
+|Workload|namespace|
+|Workload|namespace|
+|Workload|namespace|
 
