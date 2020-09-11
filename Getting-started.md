@@ -1,8 +1,12 @@
-# About Kuber-Ez
-###### Kuber-Ez is a web-based tool for kubernetes manifest composition and operation tool in a visual way that requires minimal understanding of Yaml and CLI
+## Kuber-Ez
+#### Kuber-Ez는 Yaml 및 CLI에 대한 최소한의 이해만으로도 kubernetes 매니페스트 및 배포 모형을 구성할 수 있는 시각적 방식의 웹 기반 도구입니다.  
+<br/>
 
-### Kuber-Ez의 기능
-![kuberEz_ui](https://user-images.githubusercontent.com/48265118/92451391-98250300-f1f7-11ea-915c-6b24f8f80639.png)
+![image1](https://user-images.githubusercontent.com/35618409/92839680-38a73d00-f41b-11ea-912d-3df071a2e32c.png)
+
+<br/>
+
+#### 제공하는 기능
 
 1. 웹 기반으로 실행되며, 그룹화된 Kubernetes 오브젝트 팔레트를 통해 중앙 캔버스에 오브젝트를 모델링 할 수 있다.
 2. 캔버스에 모델링된 오브젝트는 더블클릭하여 UI 편집창을 통해 프로퍼티를 정의할 수 있다.
