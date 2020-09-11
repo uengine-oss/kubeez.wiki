@@ -1,5 +1,3 @@
-## 기본 설치
-
 ### 1. Standalone Mode
 ###### If you want to use the KuberEz for simply drawing models and generating Yaml, you only need to run front-end server
 
