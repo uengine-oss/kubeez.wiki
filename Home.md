@@ -5,7 +5,11 @@ Kuber-Ez는 Yaml 및 CLI에 대한 최소한의 이해만으로도 kubernetes �
 <img src="https://user-images.githubusercontent.com/35618409/92839680-38a73d00-f41b-11ea-912d-3df071a2e32c.png" width="80%">
 <br/>
 
-#### Kuber-Ez Features
+#### about Kuber-Ez
+- 쿠버네티스는 여러분들의 서비스가 무정지 배포 및 Self-Healing되어 항상성을 유지하도록 하는 강력한 기능을 가진 컨테이너 오케스트레이터(Container Orchestrator)입니다.
+
+<br/>
+#### Features
 
 * Kuber-Ez는 Web Browser 환경에서 실행되며, Kubernetes(http://cncf.io)에서 정의하는 모든 객체들을 객체가 가진 기능별로 분류하여 도구의 오브젝트 팔레트(Object Palette)를 통해 제공합니다. 
 * 팔레트에서 객체를 선택하면 중앙(Canvas Area)에 선택된 객체가 표시되고, 이를 더블클릭하여 나타나는 퍼로퍼티 창에서 속성값을 설정합니다.   
@@ -14,12 +18,11 @@ Kuber-Ez는 Yaml 및 CLI에 대한 최소한의 이해만으로도 kubernetes �
 * 도구는 퍼블릭 클라우드(e.g. GCP, AWS, Azure, NCP) 연계을 위한 관리기능을 제공합니다. 
 * 완료된 다이어그램은 등록된 클라우드와 연결하여 온라인 배포할 수 있으며, YAML화일 형식, 또는 Helm Chart기반으로 아카이브 파일을 다운로드할 수 있습니다.    
 * 클라우드에 배포된 객체의 실행정보를 받아와 상태정보를 인지할 수 있는 모니터링 기능을 제공합니다.  
-<br/>
 
-#### Kuber-Ez Features
 <br/>
-
 #### 실행환경 및 서비스 유형
 * Chrome Brower에 최적화되어 있습니다.(최신 버전 권장)
 * 모든 운영체제(Windows, Linux, Mac)를 지원하며, 최소 512MB 이상의 메모리 필요
-* On-Premise 버전 및 SaaS 기반의 서비스를 제공합니다. [[On-Premise 설치 방법]](https://github.com/uengine-oss/kuber-ez/wiki/1.Installation)
+* On-Premise 버전 및 SaaS 기반의 서비스를 제공합니다. [[How to install Kuber-Ez]](https://github.com/uengine-oss/kuber-ez/wiki/1.Installation)
+
+<br/>
