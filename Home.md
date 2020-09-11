@@ -3,6 +3,7 @@ Kuber-Ez는 Yaml 및 CLI에 대한 최소한의 이해만으로도 kubernetes �
 <br/>
 
 <img src="https://user-images.githubusercontent.com/35618409/92839680-38a73d00-f41b-11ea-912d-3df071a2e32c.png" width="80%">
+
 <br/>
 
 ### about Kuber-Ez
@@ -25,15 +26,15 @@ Kuber-Ez는 Yaml 및 CLI에 대한 최소한의 이해만으로도 kubernetes �
 <br/>
 
 ### 실행환경 및 서비스 유형
-* Chrome Brower에 최적화되어 있습니다.(최신 버전 권장)
+* Kuber-Ez는 Chrome Brower에 최적화되어 있습니다.(최신 버전 권장)
 * 모든 운영체제(Windows, Linux, Mac)를 지원하며, 최소 512MB 이상의 메모리 필요
 * On-Premise 버전 및 SaaS 기반의 서비스를 제공합니다. [[How to install Kuber-Ez]](https://github.com/uengine-oss/kuber-ez/wiki/1.Installation)
 
 <br/>
 
-### 기대 효과
-* Chrome Brower에 최적화되어 있습니다.(최신 버전 권장)
-* 모든 운영체제(Windows, Linux, Mac)를 지원하며, 최소 512MB 이상의 메모리 필요
-* On-Premise 버전 및 SaaS 기반의 서비스를 제공합니다. [[How to install Kuber-Ez]](https://github.com/uengine-oss/kuber-ez/wiki/1.Installation)
+### 장점 및 기대효과
+* YAML 및 CLI 명령어에 익숙하지 않은 사용자도 쉽게 사용할 수 있는 UI/UX를 제공합니다.  
+* 객체별 실행 명령어 확인, 생성된 YAML 미리보기, 다양한 유형별 다운로드 기능을 통한 학습의 기회를 제공합니다. 
+* 쿠버네티스에 익숙한 사용자에게도 도구를 통해 데브옵스 프로세스의 리드 타임(Lead time)을 단축시켜 줍니다.
 
 <br/>
