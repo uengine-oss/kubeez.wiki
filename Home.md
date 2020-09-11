@@ -19,7 +19,7 @@ Kuber-Ez는 Yaml 및 CLI에 대한 최소한의 이해만으로도 kubernetes �
 #### Kuber-Ez Features
 <br/>
 
-#### 실행 및 서비스환경
+#### 실행환경 및 서비스 유형
 * Chrome Brower에 최적화되어 있습니다.(최신 버전 권장)
 * 모든 운영체제(Windows, Linux, Mac)를 지원하며, 최소 512MB 이상의 메모리 필요
-* On-Premise와 SaaS 기반의 서비스를 제공합니다. 
+* On-Premise 버전 및 SaaS 기반의 서비스를 제공합니다. [[On-Premise 설치 방법]](https://github.com/uengine-oss/kuber-ez/wiki/1.Installation)
