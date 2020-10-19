@@ -6,4 +6,8 @@
     * [Ingress Service Routing](https://github.com/uengine-oss/kuber-ez/wiki/Ingress-Service-Routing)
     * [AutoScaler Object](https://github.com/uengine-oss/kuber-ez/wiki/AutoScaler-Object)
     * [Volume Object](https://github.com/uengine-oss/kuber-ez/wiki/Volume-Object)
+    * [ConfigMap Object](https://github.com/uengine-oss/kuber-ez/wiki/ConfigMap-Object)
+    * [Istio Gateway, VirtualService](https://github.com/uengine-oss/kuber-ez/wiki/Istio-Gateway,-VirtualService)
+    * [Istio DestinationRule](https://github.com/uengine-oss/kuber-ez/wiki/Istio-DestinationRule)
+    * [Helm Chart](https://github.com/uengine-oss/kuber-ez/wiki/Helm-Chart)
   * [Reference Video](https://github.com/uengine-oss/kuber-ez/wiki/4.-Reference-Video)
