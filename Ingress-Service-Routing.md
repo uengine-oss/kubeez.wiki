@@ -31,9 +31,9 @@
 
 > - Ingress와 Service의 연결선을 더블클릭하여 연결 프로퍼티 편집창을 호출합니다.
 > - 각 연결선의 Service Path는 다음과 같이 입력합니다.
-   >> Service Path: /order<br/><hr/>
-   >> Service Path: /product<br/><hr/>
-   >> Service Path: /delivery<br/>
+   >> Service Path: /orders<br/><hr/>
+   >> Service Path: /products<br/><hr/>
+   >> Service Path: /deliveries<br/>
 <br/>
 
 #### 2-3. Yaml 확인 및 클라우드 배포
