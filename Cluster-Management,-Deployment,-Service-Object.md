@@ -17,7 +17,7 @@
 <br/>
 
 #### 1-2. Deployment 객체 생성
-#### 1-2-1. 오브젝트 팔레트에서 Workload의 Deployment 객체를 선택합니다.
+#### 1-2-1. 오브젝트 팔레트에서 Workload의 Deployment 객체를 선택합니다. (주문/상품/배송용 Deployment 3개 생성)
 <img src="https://user-images.githubusercontent.com/48265118/93057137-681ea980-f6a8-11ea-9f63-ee56db1e7fb6.png">
 
  > - Workload에 마우스를 hover하였을 때 나타난 객체들 중 Deployment를 클릭합니다.
