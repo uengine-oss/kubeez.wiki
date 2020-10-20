@@ -1,4 +1,4 @@
-### Use Case #7. 동기호출이 많은 상품 서비스에 장애 발생시, 장애전파를 사전에 차단하기 위해 Istio의 Circuit Breaker를 적용하여 서비스의 Resilency를 높이는 전략을 적용합니다.
+### Test Case #7. 상품 서비스에 장애 발생시, 장애전파를 사전 차단하기 위해, Istio의 Circuit Breaker를 적용하여 서비스의 Resilency를 높이는 전략을 적용합니다.
 <hr/><br/>
 
 #### 7-1. Istio DestinationRule 생성
