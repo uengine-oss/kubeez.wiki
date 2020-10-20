@@ -1,4 +1,4 @@
-### Use Case #2. API Gateway 단일 창구를 통해, 요청 패스 기반(Path based)으로 서비스가 분기되도록 설정합니다.
+### Test Case #2. API Gateway를 통해, 12st Mall의 서비스가 라우팅되도록 설정합니다.
 <hr/><br/>
 
 #### 2-1. API Gateway 생성 및 설정
