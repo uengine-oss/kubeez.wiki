@@ -12,8 +12,8 @@
  > - 각 프로퍼티값은 다음과 같이 입력합니다.
    >> Name: config-delivery<br/>
    >> Data: <br/>
-   >>> name: API_HOST<br/>
-   >>> value: http://${GATEWAY_IP}:8080<br/>
+   >>> name: Logistics_API<br/>
+   >>> value: http://211.34.11.22:8080<br/>
 
 <br/>
 
