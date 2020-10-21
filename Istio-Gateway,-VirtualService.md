@@ -6,12 +6,12 @@
 <img src="https://user-images.githubusercontent.com/48265118/93735182-0bc30900-fc17-11ea-8ae0-1e8001ca2e31.png" width="80%">
 
  > - 다음 명령어를 실행합니다.
- > - curl -L https://github.com/istio/istio/releases/download/1.1.13/istio-1.1.13-linux.tar.gz | tar xz
- > - cd istio-1.1.13
+ > - curl -L https://istio.io/downloadIstio | ISTIO_VERSION=1.7.1 TARGET_ARCH=x86_64 sh -
+ > - cd istio-1.7.1
  > - export PATH=$PWD/bin:$PATH
- > - kubectl apply -f install/kubernetes/istio-demo.yaml
+ > - istioctl install --set profile=demo
 
-#### 6-1-2. 설치가 정상적으로 되었는지 kubectl get po 명령어를 통해 확인합니다.
+#### 6-1-2. 설치가 정상적으로 되었는지 명령어(kubectl get pod -n istio-system)를 통해 확인합니다.
 <img src="https://user-images.githubusercontent.com/48265118/93735845-53e32b00-fc19-11ea-9338-324d99f04063.png" width="70%">
 
  > - 다음 명령어를 입력하고 출력된 값을 확인합니다.
