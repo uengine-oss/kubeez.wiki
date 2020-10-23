@@ -43,4 +43,7 @@ Kuber-Ez는 Yaml 및 CLI에 대한 최소한의 이해만으로도 kubernetes �
 
 ### 주문/상품/배송 서비스를 시나리오로 한 KuberEz 전,후 비교 
 
-<img src="https://user-images.githubusercontent.com/35618409/96990423-0e8c8300-1562-11eb-9430-d6aec52ead7d.png" width="80%">
+[<img src="https://user-images.githubusercontent.com/35618409/96990423-0e8c8300-1562-11eb-9430-d6aec52ead7d.png" width="80%">]
+(https://youtu.be/JBWugG4vznQ)
+
+<br/>
