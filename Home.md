@@ -40,3 +40,6 @@ Kuber-Ez는 Yaml 및 CLI에 대한 최소한의 이해만으로도 kubernetes �
 * 다양한 교육 및 MSA 프로젝트 현장에서의 활용으로 클라우드 산업 활성화 지원 
 
 <br/>
+
+### KuberEz 소개영상: 주문/상품/배송 서비스를 시나리오로 한 KuberEz 전,후 비교 
+
