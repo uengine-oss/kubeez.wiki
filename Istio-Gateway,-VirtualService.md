@@ -3,7 +3,7 @@
 
 #### 6-1. Istio 설치
 #### 6-1-1. shell 영역에서 명령어를 통해 Istio 패키지를 다운로드하고 설치합니다.
-<img src="https://user-images.githubusercontent.com/48265118/93735182-0bc30900-fc17-11ea-8ae0-1e8001ca2e31.png" width="80%">
+<img src="" width="80%">
 
  > - 다음 명령어를 실행합니다.
  > - curl -L https://istio.io/downloadIstio | ISTIO_VERSION=1.7.1 TARGET_ARCH=x86_64 sh -
@@ -31,39 +31,74 @@
 <img src="https://user-images.githubusercontent.com/48265118/93747041-14283d80-fc31-11ea-8901-784625e7b758.png" width="70%">
 
 #### 6-2-2. 캔버스에 그려진 Gateway, VirtualSevice 객체의 프로퍼티를 정의합니다.
-<img src="https://user-images.githubusercontent.com/48265118/93847410-cc152380-fce1-11ea-9562-4796875eb988.png" width="70%">
-<img src="https://user-images.githubusercontent.com/48265118/93847406-cb7c8d00-fce1-11ea-9b4e-0aa1bd2d842a.png" width="70%">
+<img src="https://user-images.githubusercontent.com/48265118/96972244-36bfb600-1551-11eb-97b9-7697858b5cd1.png" width="70%">
+<img src="https://user-images.githubusercontent.com/48265118/96972248-37f0e300-1551-11eb-8875-a78009a85193.png" width="70%">
 
  > - Gateway, VirtualSevice 객체를 더블클릭하여 프로퍼티 편집창을 호출합니다.
  > - 각 프로퍼티값은 다음과 같이 입력합니다.
-   >> Name: api-gateway<br/>
-   >> Port: 80<br/>
+   >> Name: istio-gateway<br/>
+   >> Server Port: 80<br/>
    >> Server Name: http<br/>
-   >> Protocol: HTTP<br/><hr/>
-   >> Name: order<br/>
-   >> Host: order<br/><hr/>
-   >> Name: product<br/>
-   >> Host: product<br/><hr/>
-   >> Name: delivery<br/>
-   >> Host: delivery<br/>
+   >> Protocol: HTTP<br/>
+   >> Server Hosts: *<br/><hr/>
+   >> Name: vs-order<br/><hr/>
+   >> Name: vs-product<br/><hr/>
+   >> Name: vs-delivery<br/>
 
 #### 6-2-3. Gateway와 VirtualService 객체를 연결합니다.
-<img src="https://user-images.githubusercontent.com/48265118/93848401-72fabf00-fce4-11ea-982f-d9a0737a1458.png" width="70%">
+<img src="https://user-images.githubusercontent.com/48265118/96973723-3de7c380-1553-11eb-8ba6-60d6f577f939.png" width="70%">
 
  > - Gateway 객체를 클릭하여 ↗ 화살표 버튼을 클릭합니다.
  > - 연결 점선이 나타나면 VirtualService 객체를 클릭합니다.
- > - 연결선이 생기면 Gateway 객체를 더블클릭하여 hosts에 VirtualService 객체에서 설정한 host 값이 있는지 확인합니다.
+ > - 연결선이 생기면 VirtualService 객체를 더블클릭하여 gateways 설정값과 hosts에 Gateway 객체에서 설정한 hosts 값이 있는지 확인합니다.
 
 <br/>
 
-#### 6-3. Yaml 확인
-#### 6-3-1. Code Preview에 들어가 객체의 Yaml을 확인합니다.
+#### 6-4. Ingress 삭제 및 VirtualService와 Service 연결
+#### 6-4-1. Ingress 객체를 삭제합니다.
+<p>
+<img src="https://user-images.githubusercontent.com/48265118/93858956-ee19a080-fcf7-11ea-930d-69287838cc0d.png" width="35%">
+<img src="https://user-images.githubusercontent.com/48265118/93859555-bceda000-fcf8-11ea-9783-638845fd31c6.png" width="45%">
+</p>
+<img src="https://user-images.githubusercontent.com/48265118/93859857-279edb80-fcf9-11ea-84ed-eb8d13d10a87.png" width="40%">
+
+ > - Ingress 객체의 컨텍스트 메뉴에서 Delete Ingress를 클릭합니다.
+ > - shell 영역에 kubectl delete ingress 명령어가 정상적으로 실행되었는지 확인합니다.
+ > - Ingress 객체의 휴지통 버튼을 클릭하여 캔버스에서 객체를 삭제합니다.
+
+#### 6-4-2. VirtualService와 Service 객체를 연결합니다.
+<img src="https://user-images.githubusercontent.com/48265118/96975729-d8490680-1555-11eb-9313-e5ee82c79d72.png" width="70%">
+
+ > - VirtualService객체를 클릭하여 ↗ 화살표 버튼을 클릭합니다.
+ > - 연결 점선이 나타나면 Service객체를 클릭합니다.
+ > - 연결선이 생기면 VirtualService 객체를 더블클릭하여 http 설정에 match, route, retries 설정값이 주입되었는지 확인합니다.
+
+<br/>
+
+#### 6-4. Yaml 확인 및 클라우드 배포
+#### 6-4-1. Code Preview에 들어가 객체의 Yaml을 확인합니다.
 <img src="https://user-images.githubusercontent.com/48265118/93413383-21b09100-f8da-11ea-8351-3e814f6e4d2b.png" width="50%">
 <p>
-<img src="https://user-images.githubusercontent.com/48265118/93849443-1b118780-fce7-11ea-95d2-f632e0d26b53.png" width="40%">
-<img src="https://user-images.githubusercontent.com/48265118/93849444-1c42b480-fce7-11ea-9b9d-5d6b4d26a4fa.png" width="40%">
+<img src="" width="40%">
+<img src="" width="40%">
 </p>
 
  > - Yaml과 프로퍼티 편집창에서 설정한 값이 맞는지 확인합니다.
+
+#### 6-4-2. 메뉴 영역에서 Deploy 버튼을 클릭하여 객체를 배포합니다.
+<p>
+<img src="https://user-images.githubusercontent.com/48265118/93413385-22492780-f8da-11ea-8c44-34605e630f44.png" width="40%">
+<img src="https://user-images.githubusercontent.com/48265118/93413386-22e1be00-f8da-11ea-9a3a-09d9ccd469fb.png" width="30%">
+</p>
+
+ > - 배포 전 클러스터 정보를 확인하고 Deploy를 클릭합니다.
+<br/>
+
+#### 6-5. kubectl CLI
+##### 6-5-1. Shell 영역에서 kubectl get 명령어로 배포를 확인합니다.
+<img src="" width="70%">
+
+ > - kubectl get gateway -n default 명령어 입력 후 Gateway 객체가 정상적으로 배포되었는지 확인합니다.
+ > - kubectl get virtualservice -n default 명령어 입력 후 VirtualService 객체가 정상적으로 배포되었는지 확인합니다.
 
 <br/><br/>
