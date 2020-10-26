@@ -54,8 +54,8 @@
 
 <br/>
 
-#### 6-4. Ingress 삭제 및 VirtualService와 Service 연결
-#### 6-4-1. Ingress 객체를 삭제합니다.
+#### 6-3. Ingress 삭제 및 VirtualService와 Service 연결
+#### 6-3-1. Ingress 객체를 삭제합니다.
 <p>
 <img src="https://user-images.githubusercontent.com/48265118/93858956-ee19a080-fcf7-11ea-930d-69287838cc0d.png" width="35%">
 <img src="https://user-images.githubusercontent.com/48265118/93859555-bceda000-fcf8-11ea-9783-638845fd31c6.png" width="45%">
@@ -66,7 +66,7 @@
  > - shell 영역에 kubectl delete ingress 명령어가 정상적으로 실행되었는지 확인합니다.
  > - Ingress 객체의 휴지통 버튼을 클릭하여 캔버스에서 객체를 삭제합니다.
 
-#### 6-4-2. VirtualService와 Service 객체를 연결합니다.
+#### 6-3-2. VirtualService와 Service 객체를 연결합니다.
 <img src="https://user-images.githubusercontent.com/48265118/96975729-d8490680-1555-11eb-9313-e5ee82c79d72.png" width="70%">
 
  > - VirtualService객체를 클릭하여 ↗ 화살표 버튼을 클릭합니다.
@@ -79,8 +79,8 @@
 #### 6-4-1. Code Preview에 들어가 객체의 Yaml을 확인합니다.
 <img src="https://user-images.githubusercontent.com/48265118/93413383-21b09100-f8da-11ea-8351-3e814f6e4d2b.png" width="50%">
 <p>
-<img src="" width="40%">
-<img src="" width="40%">
+<img src="https://user-images.githubusercontent.com/48265118/97126040-225e0200-1779-11eb-8cf5-d1ad803901e4.png" width="40%">
+<img src="https://user-images.githubusercontent.com/48265118/97126041-238f2f00-1779-11eb-8b39-9c3fe2188069.png" width="40%">
 </p>
 
  > - Yaml과 프로퍼티 편집창에서 설정한 값이 맞는지 확인합니다.
