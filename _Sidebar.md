@@ -2,6 +2,7 @@
   * [Installation](https://github.com/uengine-oss/kuber-ez/wiki/1.Installation)
   * [Quick Tour](https://github.com/uengine-oss/kuber-ez/wiki/2.Quick-Tour)
   * [How to use Kuber-Ez](https://github.com/uengine-oss/kuber-ez/wiki/3.How-to-use-Kuber-Ez)
+    * [Cluster Information](https://github.com/uengine-oss/kuber-ez/wiki/Cluster-Information)
     * [Cluster Management, Deployment, Service Object](https://github.com/uengine-oss/kuber-ez/wiki/Cluster-Management,-Deployment,-Service-Object)
     * [Ingress Service Routing](https://github.com/uengine-oss/kuber-ez/wiki/Ingress-Service-Routing)
     * [AutoScaler Object](https://github.com/uengine-oss/kuber-ez/wiki/AutoScaler-Object)
