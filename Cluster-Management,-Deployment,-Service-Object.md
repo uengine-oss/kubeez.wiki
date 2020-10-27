@@ -1,11 +1,12 @@
 ### Test Case #1. 주문/상품/배송의 각 마이크로서비스를 배포하고 서비스를 생성합니다.
-<hr/><br/>
+<hr/>
 
 #### 1-1. 쿠버네티스 클러스터 정보 설정
 #### 1-1-1. 메뉴 영역에서 클러스터 관리 버튼을 클릭합니다.
 <img src="https://user-images.githubusercontent.com/48265118/93052167-96988680-f6a0-11ea-9401-bf6aba209b53.png" width="50%">
 
-#### 1-1-2. +버튼을 클릭해 나오는 팝업창에 클러스터 이름, API Server, Token 정보를 입력하여 등록합니다.
+#### 1-1-2. +버튼을 클릭해 나오는 팝업창에 클러스터 이름, API Server, Token 정보를 입력하여 등록합니다. 
+#### 클러스터의 API-Server, Token 정보를 얻는 방법은 [Test Case #0. 사용자가 등록할 클러스터 설정 정보를 확인합니다.](https://github.com/uengine-oss/kuber-ez/wiki/Cluster-Information) 페이지에서 확인합니다.
 <img src="https://user-images.githubusercontent.com/48265118/93052175-97c9b380-f6a0-11ea-97d6-c9d00f720797.png" width="70%">
 
 #### 1-1-3. 등록된 클러스터를 확인하고 클릭하여 캔버스의 클러스터 관리 버튼에 사용할 클러스터가 표시되었는지 확인합니다.
@@ -129,4 +130,4 @@
  > - kubectl get deploy -n default 명령어 입력 후 모든 Deployment 객체가 정상적으로 배포되었는지 확인합니다.
  > - kubectl get svc -n default 명령어 입력 후 모든 Service 객체가 정상적으로 배포되었는지 확인합니다.
 
-<br/><br/>
+<br/>
