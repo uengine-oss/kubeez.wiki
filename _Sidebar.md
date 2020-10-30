@@ -12,4 +12,4 @@
     * [Istio DestinationRule](https://github.com/uengine-oss/kuber-ez/wiki/Istio-DestinationRule)
     * [Helm Chart](https://github.com/uengine-oss/kuber-ez/wiki/Helm-Chart)
   * [Reference Video](https://github.com/uengine-oss/kuber-ez/wiki/4.-Reference-Video)
-  * [Embedding Customizing KuberEz](https://github.com/uengine-oss/kuber-ez/wiki/Embedding-Incorporating-KuberEz)
+  * [Embedding Customizing KuberEz](https://github.com/uengine-oss/kuber-ez/wiki/Embedding-and-Customizing-KuberEz)
