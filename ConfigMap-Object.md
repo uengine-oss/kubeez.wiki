@@ -47,5 +47,6 @@
 <img src="https://user-images.githubusercontent.com/48265118/93564385-8e07bf00-f9c4-11ea-9de3-622b9fc03368.png" width="70%">
 
  > - kubectl get cm -n default 명령어 입력 후 ConfigMap 객체가 정상적으로 배포되었는지 확인합니다.
+ > - kubectl exec -ti [Pod Object] -- /bin/sh 로 접속 후, env 명령어로 ConfigMap객체에 정의된 변수가 컨테이너로 전달됨을 확인
 
 <br/><br/>
