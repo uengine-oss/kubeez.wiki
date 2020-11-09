@@ -50,7 +50,7 @@
 
  > - Gateway 객체를 클릭하여 ↗ 화살표 버튼을 클릭합니다.
  > - 연결 점선이 나타나면 VirtualService 객체를 클릭합니다.
- > - 연결선이 생기면 VirtualService 객체를 더블클릭하여 gateways 설정값과 hosts에 Gateway 객체에서 설정한 hosts 값이 있는지 확인합니다.
+ > - 연결선이 생기면 VirtualService 객체를 더블클릭하여 gateways 설정값에 Istio Gateway 객체에서 설정한 이름이 있는지 확인합니다.
 
 <br/>
 
